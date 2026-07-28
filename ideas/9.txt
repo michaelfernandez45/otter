@@ -1,0 +1,11 @@
+Category: System Setup & Configuration
+
+Sub-Category: DB Interaction
+
+Title: Configure ImageMagick Policy Reconciliation in JavaScript
+
+Description: A local thumbnail service ends in a reproducible ImageMagick configuration derived from the operations database instead of the runbook's manual SQL-and-edit workflow. The JavaScript service endpoint queries tenant image-processing limits from the provided database, validates the pinned dependency versions in package-lock.json, writes a hardened policy.xml, and reports the active limits through a health endpoint. Property-style tests exercise randomized tenant configurations to verify idempotent config generation, safe resource ceilings, and disabled risky coders such as PDF and PS.
+
+Language: JavaScript
+
+Additional Inspiration: A partially implemented Node.js HTTP service with stubbed ImageMagick reconciliation endpoints, a SQLite-backed configuration repository, and an existing property-style test harness.
