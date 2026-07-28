@@ -1,0 +1,12 @@
+{
+  "name": "thumbnail-policy-service",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "thumbnail-policy": "./app/bin/thumbnail-policy"
+  },
+  "dependencies": {
+    "sql.js": "1.13.0"
+  }
+}

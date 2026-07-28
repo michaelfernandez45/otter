@@ -1,0 +1,14 @@
+**
+!Dockerfile
+!.dockerignore
+!package.json
+!package-lock.json
+!requirements.lock
+!app/**
+node_modules/
+**/__pycache__/
+**/*.pyc
+**/.env
+**/.git
+**/solution/
+**/tests/
