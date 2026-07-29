@@ -228,3 +228,24 @@ and included whenever other revisions are required.
   `system-administration`, `games`, or `machine-learning`. Do not create a task
   under any category outside this allowlist, even if another category later
   appears unblocked, unless the user explicitly changes this standing rule.
+
+## Errors fixed and prevention lessons
+
+This is the persistent error-memory section. Whenever an error is found and
+fixed while creating, modifying, validating, or auditing a task, append a
+concise entry here before finishing the work. Each entry must record:
+
+- the affected task and file(s);
+- the error and its observable symptom;
+- the root cause;
+- the correction applied;
+- the reusable prevention rule;
+- the static, unit, build, oracle, or audit check that detects recurrence.
+
+Before creating or modifying any task, review every entry in this section and
+apply its prevention rules. Before completing a task audit, explicitly check
+that none of the recorded errors have recurred.
+
+### Recorded errors
+
+No task-specific corrected errors have been recorded yet.

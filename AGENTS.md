@@ -33,6 +33,11 @@ Before proposing, designing, creating, modifying, or auditing any task:
 11. Read `/home/godlike/snorkel/references/sample_rubric.md` before creating
     each task's reviewer-facing `rubric.md`. Follow its `# Rubric 1` and
     `Agent …, ±N` format while also applying all current rubric rules.
+12. Read the `Errors fixed and prevention lessons` section of
+    `/home/godlike/snorkel/TERMINUS_TASK_RULES.md` before task work. Whenever
+    an error is corrected, append its symptom, root cause, fix, reusable
+    prevention rule, and recurrence-detection check to that section. Audit
+    every task against all recorded prevention lessons.
 
 The root `AGENTS.md` is workspace control material. Never copy it, other AI
 scaffolding files, reviewer notes, or audit reports into a task's
